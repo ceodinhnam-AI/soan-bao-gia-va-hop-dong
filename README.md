@@ -2,6 +2,12 @@
 
 Skill cho Codex để soạn báo giá, hợp đồng và hồ sơ dịch vụ dựa trên tài liệu người dùng cung cấp. Gói gồm [hướng dẫn Skill](soan-bao-gia-va-hop-dong/SKILL.md), [quy trình Second Brain](soan-bao-gia-va-hop-dong/references/second-brain.md), [danh mục biểu mẫu](soan-bao-gia-va-hop-dong/references/bieu-mau.md) và công cụ đối chiếu tiền trước thuế, thuế và tổng thanh toán.
 
+## Tải Skill
+
+- [Tải ZIP v1.0.0 trực tiếp](https://github.com/ceodinhnam-AI/soan-bao-gia-va-hop-dong/releases/download/v1.0.0/soan-bao-gia-va-hop-dong-v1.0.0.zip)
+- [Mở tệp ZIP trên tab Code](./soan-bao-gia-va-hop-dong-v1.0.0.zip)
+- [Bản phát hành và Git bundle](https://github.com/ceodinhnam-AI/soan-bao-gia-va-hop-dong/releases/tag/v1.0.0)
+
 ## Sử dụng
 
 Mở Codex và gọi `$soan-bao-gia-va-hop-dong`, rồi cung cấp thông tin Bên B, hạng mục, giá và đường dẫn tệp mẫu. Skill dùng chính tài liệu được chỉ định khi soạn. Bộ mẫu dự phòng gồm năm loại hồ sơ và hai bố cục thay thế từ mẫu gốc đã thay dữ liệu giao dịch bằng trường điền.

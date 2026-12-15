@@ -1,0 +1,6 @@
+interface:
+  display_name: "soạn báo giá và hợp đồng"
+  short_description: "Soạn báo giá, hợp đồng theo mẫu của bạn"
+  default_prompt: "Dùng $soan-bao-gia-va-hop-dong để soạn báo giá và hợp đồng từ thông tin Bên B, hạng mục và biểu mẫu tôi cung cấp."
+policy:
+  allow_implicit_invocation: true
